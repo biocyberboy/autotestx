@@ -26,6 +26,9 @@
   ],
   "author": "you",
   "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.49.0"
+  },
   "devDependencies": {
     "tsx": "^4.15.7",
     "typescript": "^5.6.3"
