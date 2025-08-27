@@ -1,0 +1,33 @@
+{
+  "name": "autotestx",
+  "version": "0.1.0",
+  "description": "A minimal, educational autotest library skeleton (Playwright-like) for AI agents to extend.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "autotestx": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build",
+    "dev": "tsx src/cli.ts",
+    "run": "node dist/cli.js",
+    "example": "tsx src/cli.ts"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "testing",
+    "playwright",
+    "automation",
+    "skeleton",
+    "ai"
+  ],
+  "author": "you",
+  "license": "MIT",
+  "devDependencies": {
+    "tsx": "^4.15.7",
+    "typescript": "^5.6.3"
+  }
+}
